@@ -20,6 +20,7 @@
 | S14 | AI 기본법 시행 관련 기사 (뉴시스 2026-01-21 등) | https://www.newsis.com/view/NISX20260121_0003485509 | **검색 요약만** | 7절 F, 8절 (생성형 AI 표시·고지 의무, 2026-01-22 시행). **전문가 확인 필요** |
 | S15 | 개정 전자상거래법 다크패턴 규제 (정책브리핑, 법률신문) | https://www.korea.kr/news/policyNewsView.do?newsId=148939436 , https://www.lawtimes.co.kr/news/articleView.html?idxno=205545 | **검색 요약만** | 6-1절 (2025-02-14 시행, 무료→유료 전환 시 30일 이내 동의·고지). **전문가 확인 필요** |
 | S16 | CPI 관련 검색 결과 (Semnexus 2026, Singular Q2 2026, Adjust H1 2026 보도) | https://semnexus.com/cpi-by-country-where-app-budget-goes-furthest-2026/ , https://www.singular.net/ko/quarterly-report-2026-q2/ , https://ppc.land/uk-and-ireland-app-install-costs-gain-80-to-3-85-highest-adjust-tracks/ | **검색 요약만** (ppc.land는 이 환경에서 열리지 않음) | 9절 "확인 불가" 판단. 수치는 본문 근거로 쓰지 않음 |
+| S17 | Apple App Store 검색 API (한국·미국) | `https://itunes.apple.com/search?term={검색어}&country={us,kr}&entity=software&limit=50` (검색어별 URL은 `raw_data/tool_replacement_search_2026-12-04.csv`) | 원문 확인(JSON) | `tool_replacement_research.md` 2·3절 도구 후보별 경쟁 앱 수, 평점 수, 출시 연도 |
 
 ## 원자료 파일 (`raw_data/`)
 
@@ -30,4 +31,6 @@
 | `category_stats_appstore_2026-12-04.csv` | 카테고리별 전체 Top 100 포함 수, 신규 진입 수 | S1에서 계산 |
 | `app_details_lookup_2026-12-04.csv` | 후보 유형 앱 약 60개 × 한국·미국 스토어 상세 | S5 |
 | `app_iap_prices_2026-12-04.csv` | 인앱 구매 항목·가격(App Store 페이지 표시분) | S6 |
+| `tool_replacement_search_2026-12-04.csv` | 도구 후보 36개 × 한국·미국 검색 결과 요약 | S17 |
+| `tool_apps_in_charts_details_2026-12-04.csv` | 차트에 든 도구 대체형 앱 상세 | S1, S5 |
 | `app_reviews_1to3star_2026-12-04.csv` | 23개 앱의 최근 리뷰 중 1~3점(본문은 200자로 자름) | S7 |
