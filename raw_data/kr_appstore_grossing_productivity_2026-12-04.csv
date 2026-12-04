@@ -1,0 +1,101 @@
+rank,app_id,name,developer,category,category_id,release_date,price,feed_updated,source_url
+1,6448311069,ChatGPT,"OpenAI OpCo, LLC",Productivity,6007,2023-05-24,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+2,6473753684,Claude by Anthropic,Anthropic PBC,Productivity,6007,2024-05-01,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+3,6477489729,Google Gemini,Google,Productivity,6007,2024-11-13,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+4,6670324846,Grok,X Corp.,Productivity,6007,2025-01-24,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+5,422689480,Gmail: Google이 제공하는 이메일,Google,Productivity,6007,2011-11-02,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+6,6450364080,Plaud: AI 업무 파트너,PLAUD LLC,Productivity,6007,2023-10-29,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+7,6795790129,피클: 나만의 AI 에이전트,Pickle Company,Productivity,6007,2026-08-10,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+8,507874739,Google 드라이브 – 안전한 온라인 파일 저장공간,Google,Productivity,6007,2012-06-28,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+9,6739554054,젠스파크 AI 워크스페이스,GENSPARK INC,Productivity,6007,2025-02-28,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+10,1668000334,Perplexity - 무엇이든 물어보세요,"Perplexity AI, Inc.",Productivity,6007,2023-03-27,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+11,1632867925,daglo: All-in-one AI Notetaker,ActionPower Corp.,Productivity,6007,2022-07-12,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+12,1540238220,vFlat Scan - PDF 스캐너,"VoyagerX, Inc.",Productivity,6007,2020-11-22,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+13,6794501026,Grok Bot,X Corp.,Productivity,6007,2026-08-11,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+14,6759487521,AnySchedule - 공유 캘린더·일정 관리 플래너,ReleCompany,Productivity,6007,2026-02-22,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+15,698070860,"폴라리스 오피스 - 한글, PDF, MS문서, GPT",Polaris Office Corp.,Productivity,6007,2013-09-22,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+16,821381018,TimeBlocks - Mobile Planner,"TimeBlocks, inc.",Productivity,6007,2014-06-20,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+17,1499925527,베이키 - 산돌구름 모바일 폰트 앱의 새로운 이름,Sandoll Inc.,Productivity,6007,2020-03-10,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+18,388627783,CamScanner - 문서 스캔 & PDF 변환,"INTSIG Information Co., Ltd",Productivity,6007,2010-08-27,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+19,327630330,Dropbox: 클라우드 드라이브 및 파일 저장공간,"Dropbox, Inc.",Productivity,6007,2009-09-29,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+20,1451784328,Google One,Google,Productivity,6007,2020-11-18,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+21,6740909540,Manus AI (마누스) - 범용 AI 에이전트,BUTTERFLY EFFECT PTE. LTD.,Productivity,6007,2025-03-27,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+22,1444383602,"Goodnotes: AI 노트, 문서, PDF",Goodnotes Limited,Productivity,6007,2019-01-15,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+23,6761884631,PopMaker - Creator AI Tool,"Chongqing Cuyi Technology Co., Ltd",Productivity,6007,2026-04-22,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+24,6503079839,티로 Tiro - 가장 정확한 AI 회의록,ThePlato Inc.,Productivity,6007,2025-04-16,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+25,1232780281,"Notion: 메모, 작업, AI","Notion Labs, Incorporated",Productivity,6007,2017-09-14,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+26,477537958,Microsoft OneDrive,Microsoft Corporation,Productivity,6007,2011-12-13,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+27,586683407,Microsoft Excel,Microsoft Corporation,Productivity,6007,2014-03-27,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+28,706857885,MEGA: 암호화된 클라우드 저장소,Mega Networks LLC,Productivity,6007,2013-11-26,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+29,1391782046,Surfshark VPN: 프리미엄 VPN 경험,SURFSHARK LTD,Productivity,6007,2018-08-01,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+30,1370293473,VPN - Super Unlimited Proxy,Mobile Jump Pte Ltd,Productivity,6007,2018-05-15,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+31,281796108,Evernote - Notes Organizer,Evernote Corporation,Productivity,6007,2019-02-12,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+32,1509453185,TeraBox: 1TB 클라우드 저장소 & AI 공간,FLEXTECH INC.,Productivity,6007,2020-04-29,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+33,1365309175,Turbo VPN Private Browser,INNOVATIVE CONNECTING PTE.LIMITED,Productivity,6007,2018-04-10,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+34,6758428217,ApexDrive – 안전한 파일 저장 보관함,Estate Koala Pty Ltd,Productivity,6007,2026-02-24,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+35,1518956326,마이루틴: 루틴 습관 투두 플래너・ADHD 하루 계획표,"Minding. co., Ltd.",Productivity,6007,2020-07-04,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+36,541164041,Microsoft Copilot,Microsoft Corporation,Productivity,6007,2013-06-18,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+37,6741106252,타이밍 - 그리드 타임트래커,(주)날다,Productivity,6007,2025-06-01,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+38,1505220130,"투두메이트: 할 일 목록, 루틴 플래너",todo mate,Productivity,6007,2020-08-16,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+39,6504188981,"잠글시간: 앱 잠금, 앱 차단, 공부 타이머",OnOff Labs,Productivity,6007,2024-07-24,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+40,1603481820,"플래닛 - 할 일, 일정, 캘린더",Planit (KR),Productivity,6007,2022-02-18,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+41,6473735916,"아이젠하워 매트릭스: 투두, 메모 우선순위 관리",DO YEON PARK,Productivity,6007,2023-12-05,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+42,547166701,百度网盘,"Beijing Duyou Science and Technology Co.,Ltd.",Productivity,6007,2013-01-19,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+43,952578473,TimeTree 캘린더 공유 앱,"TimeTree, Inc.",Productivity,6007,2015-03-19,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+44,1661308505,ChatOn - 똑똑한 AI 한국어 챗봇,AIBY,Productivity,6007,2023-01-13,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+45,586447913,Microsoft Word,Microsoft Corporation,Productivity,6007,2014-03-27,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+46,626144601,TickTick:할일 목록/스케줄 플래너/미리알림/달력,Appest Limited,Productivity,6007,2013-06-19,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+47,1276437113,Otter Transcribe Voice Notes,"Otter.ai, Inc.",Productivity,6007,2018-02-23,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+48,1480649572,Notta-음성을 텍스트로 변환,MindCruiser,Productivity,6007,2019-12-19,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+49,1158877342,Grammarly: AI Keyboard & Voice,Superhuman Platform Inc,Productivity,6007,2017-11-02,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+50,1025707485,VPN Proxy Master - Super VPN,"ALL Connected Co.,Ltd",Productivity,6007,2015-12-31,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+51,564842283,TunnelBear: Safe and Fast VPN,"TunnelBear, LLC",Productivity,6007,2012-11-01,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+52,1560199731,Soniox: 음성을 텍스트로 변환 귀하의 언어로,Soniox Inc,Productivity,6007,2021-04-20,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+53,1509907307,오늘근무,"Hodosoft Co.,Ltd.",Productivity,6007,2020-05-24,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+54,6736825552,Vogl 보글,FLITTO Inc.,Productivity,6007,2025-06-24,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+55,6821322129,Less: 릴스·쇼츠 차단,Insu Oh,Productivity,6007,2026-10-21,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+56,1359104615,NIIMBOT,"WUHAN JINGCHEN INTELLIGENT IDENTIFICATION TECHNOLOGY CO., LTD",Productivity,6007,2018-04-09,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+57,6782512229,판다VPN - Fast Connect,PandaVPN,Productivity,6007,2026-08-11,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+58,6449270376,"터닝: 앱 잠금, 폰 잠금, 앱 차단, 공부 타이머",HUSTLERS Corp,Productivity,6007,2023-05-31,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+59,6745154830,동언번역-Transync AI 실시간 번역 소프트웨어,上海同言全意科技有限公司,Productivity,6007,2025-06-05,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+60,572688855,Todoist: To-Do 리스트 & 플래너,Todoist Inc.,Productivity,6007,2012-11-18,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+61,6737527615,Gemini Notebook,Google,Productivity,6007,2025-05-19,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+62,6757471107,Lovable: Build Apps With AI,Lovable Labs Incorporated,Productivity,6007,2026-04-27,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+63,1130787459,BimmerCode,SG Software GmbH & Co. KG,Productivity,6007,2016-10-11,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+64,6791071942,Smooth AI: 영어 미팅을 위한 실시간 AI,"Frictionless AI, Inc.",Productivity,6007,2026-09-17,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+65,586449534,Microsoft PowerPoint,Microsoft Corporation,Productivity,6007,2014-03-27,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+66,1558953048,minical - 일정 관리 캘린더 앱 (달력),minical Inc.,Productivity,6007,2021-03-26,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+67,1209815023,Speechify: 텍스트 음성 변환 오디오 음성화,Speechify Inc.,Productivity,6007,2017-03-02,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+68,1570563588,CalendarTask,"Beijing Xiaowei Cloud Service Technology Co., Ltd.",Productivity,6007,2021-06-21,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+69,6749257650,Typeless: AI 음성 키보드,Simply CA LLC,Productivity,6007,2025-12-22,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+70,456933691,DWG FastView-CAD 뷰어,"Gstarsoft Co., Ltd",Productivity,6007,2011-08-17,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+71,360593530,Notability: AI 노트 & 공부,Ginger Labs,Productivity,6007,2010-04-01,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+72,6812144044,LockDay: 투두리스트 & 플래너,Dat Pham,Productivity,6007,2026-09-23,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+73,1570134612,"번역기 GO: AI 번역 - 음성, 사진, 텍스트",MATdev,Productivity,6007,2021-06-14,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+74,6742061900,Venice AI,VENICE.AI,Productivity,6007,2025-08-14,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+75,6648771147,FocusFlight-집중을 되찾고 싶은 당신을 위해,Cement Planet LTD,Productivity,6007,2025-01-21,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+76,1515753232,App Blocker: 앱 차단 | 스크린타임 제한,MobileSoft s.r.o.,Productivity,6007,2021-08-17,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+77,955395198,"라이너 (Liner) - AI 검색, 챗봇, 글쓰기",Liner Corp.,Productivity,6007,2015-01-20,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+78,1667518571,ChatNow AI – 한국어 인공지능 챗봇,tappz,Productivity,6007,2023-01-24,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+79,1558240027,Meta AI,"Meta Platforms, Inc.",Productivity,6007,2026-05-12,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+80,454390333,연락처 동기화: Google 및 기타,Playa Apps,Productivity,6007,2011-08-22,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+81,1389634515,"UpNote - notes, diary, journal",UpNote Company Limited,Productivity,6007,2018-06-24,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+82,6755101229,Muse: AI Personal Assistant,TOPMUSE PTE. LTD.,Productivity,6007,2025-11-24,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+83,6757661674,SocialLite: 릴스·쇼츠 차단,Sociallite LLC,Productivity,6007,2026-01-29,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+84,1495277812,Speedy Quark VPN - VPN Proxy,"Hefei Single Machine Placement Technology Co., Ltd.",Productivity,6007,2020-03-16,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+85,1065360416,BimmerLink,SG Software GmbH & Co. KG,Productivity,6007,2016-04-06,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+86,1668787639,Chat AI: 한국어 인공지능,CODEWAY TECHNOLOGIES - FZCO,Productivity,6007,2023-03-07,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+87,517914548,Dashlane 암호 관리자,Dashlane,Productivity,6007,2012-05-21,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+88,1341250365,SkyCrew - Airlines Roster,SkyCrew FZE,Productivity,6007,2018-04-21,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+89,1487572960,NaturalReader - Text To Speech,NaturalSoft Limited,Productivity,6007,2020-08-10,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+90,6753873785,ChatGO (챗고) - 올인원 AI 챗봇 도구,Wachanga LTD,Productivity,6007,2026-01-08,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+91,6476502171,Chatbot AI - 스마트 검색 봇,Codespace Dijital Hizmetler Anonim Şirketi,Productivity,6007,2024-02-10,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+92,6766492277,AI 휴머나이저·탐지 우회 Akmon,"Numeral Digital, LLC",Productivity,6007,2026-05-21,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+93,919048459,위젯칼 - 1등 캘린더 위젯(일정관리/미리알림/달력),YunaSoft Inc.,Productivity,6007,2014-11-05,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+94,1528940523,VPN - Fast & Secure VPN ™,TOPAPPS TECH PTE LTD,Productivity,6007,2020-10-22,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+95,6737768320,데일리,Pacifiq,Productivity,6007,2025-02-03,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+96,6756247075,라이브노트: 잠금화면 메모·캘린더,LVNT,Productivity,6007,2025-12-18,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+97,288113403,"iTranslate 번역: 음성, 사진, 텍스트 번역기",Mosaic S.r.l.,Productivity,6007,2019-02-11,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+98,866450515,Forest - 집중 공부 타이머 & 디지털 디톡스,"SEEKRTECH CO., LTD.",Productivity,6007,2014-05-10,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+99,6451312394,"구글 폼용 폼,설문지 (Form for Google)",Mariia Tereshkova,Productivity,6007,2024-01-11,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json
+100,1610508128,Authenticator +,Rocket Apps GmbH,Productivity,6007,2022-05-10,0,2026-12-04T05:29:44-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6007/json

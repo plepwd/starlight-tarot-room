@@ -1,0 +1,101 @@
+rank,app_id,name,developer,category,category_id,release_date,price,feed_updated,source_url
+1,6742807800,퍼슬리: 병원·진료기록 연동 AI 닥터 건강상담,Persly Inc.,Medical,6020,2025-03-11,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+2,1494440076,"마미톡 - 대한민국 No.1 임신, 출산, 육아 국민앱","LifeX, Inc.",Medical,6020,2020-01-25,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+3,6820854853,응앱2 - 잠금화면 원클릭 수유 수면 기록,Hanung Lee,Medical,6020,2026-10-12,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+4,529443604,스노어랩 : 내 코골이 녹음하기 (SnoreLab),Reviva Softworks Ltd,Medical,6020,2012-10-25,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+5,1632339964,ECG Buddy - 의료진을 위한 AI 심전도 분석,ARPI Inc,Medical,6020,2024-02-01,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+6,1537039316,PillEye(필아이) - 약사님을 위한 알약 세기 앱,Medility Inc.,Medical,6020,2020-12-22,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+7,1034069206,해부학 - 3D 아틀라스,Catfish Animation Studio,Medical,6020,2015-09-15,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+8,1117998129,Human Anatomy Atlas 2027,Visible Body Apps,Medical,6020,2016-07-27,33000,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+9,1481825715,Prepry - ARDMS & CCI Exam Prep,Imago AI LLC,Medical,6020,2020-02-03,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+10,1404162830,열나요 - 아이를 위한 열・해열제 관리,Mobile Doctor,Medical,6020,2018-08-04,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+11,6762118692,MedCase - 의학 시뮬레이션,PARS GROWTH STUDIO YAZILIM VE TİCARET LİMİTED ŞİRKETİ,Medical,6020,2026-04-18,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+12,1252857347,삐요로그 PiyoLog - 육아 기록,PiyoLog Inc.,Medical,6020,2017-11-01,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+13,1052459780,"베이비타임 - BabyTime (수유, 육아, 일기)",Simfler Inc.,Medical,6020,2016-09-25,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+14,1525105497,혈당 추적 Glucobyte Blood Sugar,"Evolve Medical Systems, LLC",Medical,6020,2020-10-24,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+15,1169136078,Huckleberry: Baby Tracker,Huckleberry Labs Inc.,Medical,6020,2017-07-04,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+16,863196620,Sanford Guide Antimicrobial,"Antimicrobial Therapy, Inc.",Medical,6020,2014-08-28,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+17,1567047859,ECG+ | 손목 ECG 리포트 해석,Heartworks Pty Ltd,Medical,6020,2021-05-21,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+18,912563749,NYSORA Nerve Blocks,NYSORA inc.,Medical,6020,2014-09-06,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+19,6808268172,Nursing - 간호사 필수 앱,doun jeong,Medical,6020,2026-09-12,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+20,6746705608,AutoSnore: 코골이 녹음기,Tantsissa,Medical,6020,2025-11-02,7700,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+21,379320107,iRad Xrays,MEDIWARE CY LTD,Medical,6020,2010-09-22,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+22,519076558,혈압 - SmartBP BP Pulse Logger,"Evolve Medical Systems, LLC",Medical,6020,2012-06-28,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+23,1407858978,Scanbooster Control 초음파 검사,Scanbooster UG (haftungsbeschraenkt),Medical,6020,2018-10-27,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+24,6757519025,심전도 HeartLab: 워치 분석,CEPALabs SH.P.K.,Medical,6020,2026-02-22,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+25,596684220,Essential Anatomy 5,3D4Medical from Elsevier,Medical,6020,2013-02-14,33000,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+26,6759722134,"응앱 - 빠르고 편한 베이비타임 기록 (수유, 수면)",Hanung Lee,Medical,6020,2026-03-13,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+27,1309253074,iPhone용 Complete Anatomy,3D4Medical from Elsevier,Medical,6020,2017-12-16,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+28,1543393818,Celsius thermometer converter,Sergey Mosin,Medical,6020,2020-12-17,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+29,6505042165,Complete Canine Anatomy 3D,GraphicVizion,Medical,6020,2024-07-09,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+30,1320684802,TrayMinder | 트레이마인더,TrayMinder LLC,Medical,6020,2017-12-12,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+31,6758300705,ECG Tracker+ 심전도·심박변이도 분석,Artur Teodorowicz,Medical,6020,2026-02-21,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+32,6820083777,"베이비 올데이: 육아 기록, 수유, 수면, 이유식",Woochan Lee,Medical,6020,2026-10-09,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+33,1207424206,Full Code Medical Simulation,Full Code Medical Inc.,Medical,6020,2017-07-26,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+34,334876403,IMAIOS e-Anatomy,IMAIOS,Medical,6020,2009-12-04,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+35,1613720333,심전도 트레이닝｜모니터·12유도,Tsunehiro Takeuchi,Medical,6020,2022-04-07,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+36,1594705297,Visible Body Suite,Visible Body Apps,Medical,6020,2022-03-07,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+37,6742638783,A Manual of Acupuncture 2025,The Journal of Chinese Medicine Publications Ltd.,Medical,6020,2025-04-06,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+38,6739974263,스마트 빠르고 정확한 혈압 측정 - BP Mate,军 刘,Medical,6020,2025-09-09,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+39,6463851667,청각 장애인용 텍스트 변환: 음성 텍스트 변환,YOUDAO EDUCATION TECHNOLOGY (HONG KONG) LIMITED,Medical,6020,2023-09-14,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+40,1169487026,AMBOSS Medical Knowledge,AMBOSS,Medical,6020,2017-02-23,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+41,1516844582,Body Temperature App For Fever,"AboutMe Apps, Inc.",Medical,6020,2020-06-07,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+42,6767452480,아기 기록: Baby Tracker,LIZAVETA UN,Medical,6020,2026-05-13,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+43,6767875307,약 알림 및 복용 기록,EHM TECH LLC,Medical,6020,2026-05-11,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+44,945084007,골격 - 3D 해부도,Catfish Animation Studio,Medical,6020,2014-12-16,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+45,6761008167,소금빵-소통을 금방금방 AAC,소리를보는통로,Medical,6020,2026-04-06,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+46,1032767378,The eFACE,Massachusetts Eye and Ear Infirmary,Medical,6020,2015-09-04,17000,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+47,6751842978,심박수·혈압 로그: 혈당/SpO₂/BMI 기록·관리,WISERAPPS YAZILIM HIZMETLERI ANONIM SIRKETI,Medical,6020,2025-09-07,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+48,6804860511,Anatomy Recall: 3D 인체 해부학,Ruben Reut,Medical,6020,2026-08-31,9900,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+49,863327251,"약 알림 및 복약 관리 - 알약, 영양제, 피임약 알람",Aplicativos Legais,Medical,6020,2014-04-30,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+50,313401238,UpToDate Lexidrug,Lexi-Comp,Medical,6020,2009-06-22,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+51,6762088156,비타민 영양제 알약 알림 · 복약 체크,Veysel Kurnaz,Medical,6020,2026-04-19,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+52,6742169293,맘찌 AI - 임신 출산 육아 대백과,YONGSUB YOON,Medical,6020,2025-03-06,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+53,6466592345,스마트DUR+,FirstDIS,Medical,6020,2024-12-16,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+54,732245213,Voice Analyst: 음높이 및 음량,Speechtools Ltd,Medical,6020,2014-04-30,8000,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+55,6762091560,"DICOM 뷰어: CT, MRI, 엑스레이 판독",DECLAN JOHN NANTON,Medical,6020,2026-04-28,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+56,794542324,혈압 기록: 고혈압·맥박·심박수 건강기록,Custom Arts,Medical,6020,2014-03-24,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+57,806136243,슈가 지니 - 혈당 기록·당뇨 관리·혈압,H2 Inc.,Medical,6020,2014-04-11,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+58,1457086132,"Eye exercises - 시험, 운동. 시력 회복.",Dzimitry Hutkin,Medical,6020,2019-05-29,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+59,995864179,"280days : 부부가 공유하는 ""임신 기록/일기""",amane factory inc.,Medical,6020,2016-06-10,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+60,6757943378,이유식 플래너,Youngae An,Medical,6020,2026-01-19,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+61,6738398742,팜캠 PharmCam - 빠른 알약 세기,Engpharm Inc.,Medical,6020,2025-03-27,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+62,1633219654,여드름과 피부암 분석 - 건강 스캐너 온라인 AI 의사,Skinive Hold. B.V.,Medical,6020,2022-10-05,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+63,504001448,Muscles & Kinesiology,Visible Body Apps,Medical,6020,2012-02-28,44000,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+64,6757333483,RxDown: 약물 감량·단약 일지,CHIH YU LIN,Medical,6020,2026-01-15,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+65,1624921143,진통어플: 순산해요・진통 주기 측정,Wachanga LTD,Medical,6020,2022-05-26,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+66,1546989938,Guardian Monitor,Kacper Rychlinski,Medical,6020,2022-03-26,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+67,1259448817,Baby Growth Tracker・Pump Log,Wachanga LTD,Medical,6020,2018-04-22,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+68,6807493187,인체해부학: 3D 아틀라스와 해부학 퀴즈,BEGRIP,Medical,6020,2026-09-08,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+69,6476859707,MedCounter - AI 알약 카운터,Plolabs,Medical,6020,2024-02-07,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+70,6752525229,BabyKicks - 태동 추적기,"Suoma Co., Ltd",Medical,6020,2025-09-20,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+71,1472974351,테이크 - 영양제 약 알림 챙겨먹기,Liviet,Medical,6020,2019-07-24,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+72,640175976,IV Infusion Calculator,Nilbit LLC,Medical,6020,2013-09-18,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+73,6758660459,소리 증폭기 · 청력 도우미,Inverse.AI,Medical,6020,2026-02-07,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+74,6758880186,"신신당부 - 신장·콩팥 식단 분석,기록,상담,메뉴추천","Mediology Co., Ltd.",Medical,6020,2026-04-03,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+75,1010391170,생각 일기 - CBT 감정일기 & 무드트래커,Inquiry Health LLC,Medical,6020,2015-07-07,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+76,6760699565,Doz: 복약 알림 & 복용 기록,Huy Pham,Medical,6020,2026-04-08,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+77,1563870023,에픽어스 - 병원 CS 세일즈 교육 솔루션,서사,Medical,6020,2021-08-30,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+78,1640037895,PMcardio for Individuals,Powerful Medical,Medical,6020,2023-11-11,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+79,6752230388,ADA ADAT Q-Bank,Pass My Boards Inc.,Medical,6020,2025-09-17,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+80,1442101626,"실어증, 뇌졸중, 치매 언어 치료RecoverBrain",ImagiRation LLC,Medical,6020,2018-12-12,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+81,1304280138,VPOP® PRO,VetSOS Education,Medical,6020,2018-02-12,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+82,505864483,Pregnancy + | Tracker App,Philips Digital UK Limited,Medical,6020,2012-04-05,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+83,1278595136,아이 성장 기록 앱,MINSK LLC,Medical,6020,2017-10-17,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+84,968720724,Noxogy 수면 기록 및 분석,"Apirox, s.r.o.",Medical,6020,2015-05-13,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+85,1610327897,온톨,Tesser Inc.,Medical,6020,2022-03-05,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+86,6758552709,베이비대시보드 - 수유·수면 육아 기록,Sairo Studio,Medical,6020,2026-02-11,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+87,1595088697,Dental MirrorMaster 3.1,Dental-edutec Inc.,Medical,6020,2021-11-19,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+88,683975636,Acupoints for iOS,Kim June-Hyun,Medical,6020,2013-08-09,66000,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+89,6473300940,MediSearch AI,MediSearch,Medical,6020,2023-12-12,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+90,1144871267,"임신어플: 임신준비, 출산예정일, 태아 성장, 진통어플",Wachanga LTD,Medical,6020,2017-03-19,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+91,646540641,Osmosis - Med School Study App,Knowledge Diffusion,Medical,6020,2013-07-18,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+92,1593953398,Anatomy Learning - 3D Atlas,3DMedical OU,Medical,6020,2021-11-09,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+93,573916946,알약 과 의학 알리미,MediSafe Inc.,Medical,6020,2012-11-08,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+94,816133779,HEARING AID APP | Live listen,Hearing Aid App Solutions LLC,Medical,6020,2014-02-15,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+95,6752425108,Med GPT: AI 의사 어시스턴트,ASIYE GUNEY,Medical,6020,2025-09-18,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+96,387365379,Pocket Pharmacist,"Danike, Inc.",Medical,6020,2010-08-22,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+97,453176055,스마트DUR,FirstDIS,Medical,6020,2011-08-02,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+98,586149216,Monash FODMAP Diet,Monash University,Medical,6020,2012-12-17,12000,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+99,1067957933,Lecturio Medical Education,Lecturio GmbH,Medical,6020,2016-01-18,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json
+100,1356112754,Sound assistant - Ear Spy App,Application Development 21,Medical,6020,2018-03-26,0,2026-12-04T05:29:55-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6020/json

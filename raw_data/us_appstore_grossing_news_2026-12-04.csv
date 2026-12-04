@@ -1,0 +1,101 @@
+rank,app_id,name,developer,category,category_id,release_date,price,feed_updated,source_url
+1,333903271,X,X Corp.,News,6009,2009-10-09,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+2,284862083,NYTimes: US and World News,The New York Times Company,News,6009,2019-01-31,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+3,364387007,The Wall Street Journal,"Dow Jones & Company, Inc., publisher of The Wall Street Journal.",News,6009,2010-04-01,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+4,1239397626,The Economist: News & Analysis,The Economist,News,6009,2018-05-02,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+5,281941097,Bloomberg: Business News Daily,Bloomberg Finance LP,News,6009,2019-02-01,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+6,1039889567,Citizen: Safety & Live Video,"sp0n, Inc.",News,6009,2016-02-24,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+7,1419779267,Fox Nation,"Fox News Network, LLC",News,6009,2018-11-27,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+8,1324203419,Ground News,Snapwise Inc.,News,6009,2018-04-22,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+9,352509417,Washington Post: Breaking News,The Washington Post,News,6009,2010-03-03,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+10,398018310,CNBC: Stock Market & Business,Versant Media LLC,News,6009,2010-12-06,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+11,331786748,CNN: Live & Breaking News,"CNN Interactive Group, Inc.",News,6009,2009-09-29,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+12,409128287,The Guardian - US & World News,Guardian News and Media Limited,News,6009,2013-10-29,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+13,396885309,MS NOW: Live & Breaking News,Versant Media LLC,News,6009,2011-01-11,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+14,1581650857,Substack,"Substack, Inc.",News,6009,2022-03-08,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+15,1081530898,The New Yorker,Advance Magazine Publishers Inc.,News,6009,2016-04-11,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+16,1477317200,Daily Wire,Daily Wire LLC,News,6009,2019-10-02,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+17,498405045,Police Scanner Radio & Fire,GordonEdwards.net LLC,News,6009,2012-02-05,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+18,828256236,Medium: Read & Write Stories,A Medium Corporation,News,6009,2014-03-20,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+19,1200842933,Financial Times: Business News,Financial Times Ltd.,News,6009,2017-08-07,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+20,1064216828,Reddit,"REDDIT, INC.",News,6009,2016-04-07,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+21,670443321,Epoch Times: Live & Breaking,Epoch Usa Inc,News,6009,2013-07-15,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+22,397599894,The Atlantic Magazine,The Atlantic Monthly Group LLC,News,6009,2010-10-22,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+23,602660809,Reuters - Breaking World News,Thomson Reuters Enterprise Centre GmbH,News,6009,2013-03-19,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+24,384101264,Daily Mail: Breaking News Live,dmg media ltd,News,6009,2011-12-21,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+25,373238146,LA Times,Los Angeles Times Communications LLC,News,6009,2010-06-21,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+26,1034995058,theSkimm,theSkimm,News,6009,2016-04-18,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+27,888422857,Overcast Podcast App,"Overcast Radio, LLC",News,6009,2014-07-16,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+28,1199070742,Podcast App,"Evolve Global, Inc.",News,6009,2017-03-10,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+29,423260205,The San Francisco Chronicle,Hearst Newspapers,News,6009,2011-05-31,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+30,409882593,Barron’s - Investing Insights,"Dow Jones & Company, Inc., publisher of The Wall Street Journal.",News,6009,2010-12-22,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+31,845422455,Narwhal for Reddit,"robot swingset, llc.",News,6009,2014-04-10,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+32,6746114452,CrimeRadar by TownTalk,TownTalk Labs LLC,News,6009,2025-05-27,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+33,504631398,USA TODAY: US & Breaking News,USA TODAY,News,6009,2012-03-01,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+34,1080655620,BlazeTV: Pro-America,Blaze Media LLC,News,6009,2016-03-07,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+35,6752842196,The Pour Over,The Pour Over,News,6009,2025-11-16,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+36,476107280,The Minnesota Star Tribune,The Star Tribune Media Company,News,6009,2011-11-02,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+37,364147881,BBC: World News & Stories,BBC Studios Distribution Ltd.,News,6009,2010-04-01,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+38,577251728,The Philadelphia Inquirer,"Philadelphia Media Network, Inc.",News,6009,2012-11-14,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+39,383137151,Chicago Tribune,"Tribune Publishing Company, LLC",News,6009,2010-08-18,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+40,1503133294,Clubhouse,Alpha Exploration Co.,News,6009,2020-09-14,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+41,1485459932,The Information: Tech News,The Information,News,6009,2019-12-02,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+42,904023476,Detroit Free Press: Freep,"USA TODAY Co., Inc.",News,6009,2014-09-18,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+43,1477440076,Police Scanner: Fire Radio,Guru Network Limited Inc.,News,6009,2019-09-12,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+44,341776037,5-0 Radio Pro Police Scanner,Smartest Apps LLC,News,6009,2009-12-04,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+45,1574452924,Watch Duty: Wildfire & Floods,"Sherwood Forestry Service, Inc.",News,6009,2021-08-10,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+46,504537897,Haaretz - Israel News,Haaretz Daily Newspaper Ltd,News,6009,2012-02-28,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+47,414834813,Pocket Casts: Podcast Player,Automattic,News,6009,2011-01-26,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+48,294047850,"Le Monde, Live News",Societe Editrice du Monde,News,6009,2008-11-14,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+49,554260576,Business Insider: News & more,"Insider, Inc.",News,6009,2012-09-04,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+50,632761100,The Boston Globe,"BOSTON GLOBE MEDIA PARTNERS, LLC",News,6009,2013-06-13,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+51,358571317,Newsday,Newsday LLC,News,6009,2010-03-04,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+52,388947468,The Telegraph: UK & World News,TELEGRAPH MEDIA GROUP HOLDINGS LIMITED,News,6009,2010-09-20,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+53,391113483,Hartford Courant,"Tribune Publishing Company, LLC",News,6009,2010-10-07,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+54,904391210,The Detroit News: Local News,"USA TODAY Co., Inc.",News,6009,2014-09-19,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+55,354730788,New York Daily News,New York Daily News,News,6009,2010-02-17,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+56,419878345,NOLA.com,"Capital City Press, LLC",News,6009,2011-02-18,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+57,459481464,El Nuevo Día,El Nuevo Día,News,6009,2011-09-02,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+58,1145952888,The San Diego Union-Tribune,The San Diego Union-Tribune,News,6009,2016-09-15,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+59,453564805,Houston Chronicle,Hearst Newspapers,News,6009,2011-09-27,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+60,543969326,Boston Herald E-Edition,"Herald Interactive, Inc.",News,6009,2012-08-08,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+61,6476615803,Stocks.News－Market Alerts,IR Agency LLC,News,6009,2024-01-26,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+62,366466705,Miami Herald News | Local FL,The Miami Herald,News,6009,2010-06-30,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+63,526882300,Milwaukee Journal Sentinel,"USA TODAY Co., Inc.",News,6009,2012-05-22,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+64,419886579,MLive.com,MLive.com,News,6009,2011-02-18,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+65,1075599309,Police Scanner: Crime Radar,Sepia Software LLC,News,6009,2016-01-26,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+66,419202474,NJ.com,NJ.com,News,6009,2011-02-14,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+67,329502124,Seattle Times Mobile,The Seattle Times,News,6009,2009-09-10,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+68,814555930,Cincinnati.com: The Enquirer,"USA TODAY Co., Inc.",News,6009,2014-03-06,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+69,394812078,OregonLive.com,OregonLive.com,News,6009,2010-10-02,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+70,496681035,The Baltimore Sun,"Tribune Publishing Company, LLC",News,6009,2012-03-23,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+71,445643104,Austin American Statesman,Hearst Newspapers,News,6009,2011-06-30,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+72,6705133734,Argaam ON - Stock Market,ARGAAM INVESTMENT TRADING COMPANY,News,6009,2024-12-08,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+73,330213424,Coast to Coast AM Insider,"Premiere Radio Networks, Inc.",News,6009,2009-09-18,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+74,419888786,syracuse.com,syracuse.com,News,6009,2011-02-18,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+75,394810586,cleveland.com,cleveland.com,News,6009,2010-10-02,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+76,1119322983,Naples Daily News,"USA TODAY Co., Inc.",News,6009,2016-07-11,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+77,365544593,The Irish Times,The Irish Times Ltd,News,6009,2010-04-09,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+78,331907339,IndyStar: Indianapolis Star,"USA TODAY Co., Inc.",News,6009,2009-10-06,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+79,398032168,St. Louis Post-Dispatch,St. Louis Post-Dispatch,News,6009,2010-12-01,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+80,815248536,azcentral,"USA TODAY Co., Inc.",News,6009,2014-03-11,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+81,414120752,AJC News,Cox Enterprises Inc.,News,6009,2011-01-19,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+82,313904711,PressReader: News & Magazines,PressReader Inc,News,6009,2009-10-20,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+83,446106070,The Dallas Morning News,Hearst Newspapers,News,6009,2011-10-01,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+84,1072821501,Columbus Dispatch: Local News,"USA TODAY Co., Inc.",News,6009,2016-01-13,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+85,474259540,San Antonio Express-News,Hearst Newspapers,News,6009,2011-11-15,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+86,402230662,Sun Sentinel,"Tribune Publishing Company, LLC",News,6009,2010-11-28,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+87,1218912043,The Press-Enterprise,MediaNews Group,News,6009,2017-04-10,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+88,525811534,Courier Journal,"USA TODAY Co., Inc.",News,6009,2012-06-01,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+89,896628003,Espresso: World news in a shot,The Economist,News,6009,2014-11-05,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+90,1518822730,CT Insider,Hearst Newspapers,News,6009,2020-10-02,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+91,419876008,AL.com,al.com,News,6009,2011-02-17,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+92,829825445,Local News & Weather: Haystack,Haystack TV,News,6009,2014-04-08,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+93,402223551,Orlando Sentinel,"Tribune Publishing Company, LLC",News,6009,2010-11-17,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+94,1023474334,"The Providence Journal, R.I.","USA TODAY Co., Inc.",News,6009,2015-08-05,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+95,429228415,The Globe and Mail,The Globe and Mail Inc.,News,6009,2011-04-21,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+96,389701575,Lexington Herald-Leader | News,The McClatchy Company,News,6009,2010-09-28,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+97,319740707,NBC News: Breaking & US News,"NBC News Digital, LLC",News,6009,2009-06-27,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+98,375264133,Denver Post,The Denver Post,News,6009,2010-06-08,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+99,498408628,Police Scanner +,Rego Apps,News,6009,2012-02-01,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json
+100,436792321,The Times: UK & World News,Times Media Limited (Apps),News,6009,2025-08-06,0.00,2026-12-04T05:30:09-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6009/json

@@ -1,0 +1,101 @@
+rank,app_id,name,developer,category,category_id,release_date,price,feed_updated,source_url
+1,333903271,X,X Corp.,News,6009,2009-10-09,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+2,737534965,블라인드 Blind,Teamblind inc,News,6009,2013-11-27,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+3,612769954,팟빵,(주)팟빵,News,6009,2013-03-28,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+4,6667097167,뉴스보이 - 매일 뉴스로 배우는 시사·경제,Curvedroad,News,6009,2024-09-26,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+5,340212179,중앙일보,Joongang Ilbo,News,6009,2009-11-20,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+6,284862083,NYTimes: US and World News,The New York Times Company,News,6009,2019-01-31,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+7,360677289,조선일보,The Chosunilbo Company,News,6009,2010-03-15,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+8,281941097,Bloomberg: Business News Daily,Bloomberg Finance LP,News,6009,2019-02-01,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+9,1239397626,The Economist: News & Analysis,The Economist,News,6009,2018-05-02,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+10,828256236,Medium: Read & Write Stories,A Medium Corporation,News,6009,2014-03-20,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+11,406614875,한국경제 - 한경 프리미엄9,The Korea Economic Daily,News,6009,2010-12-04,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+12,1200842933,Financial Times: Business News,Financial Times Ltd.,News,6009,2017-06-27,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+13,396855834,日本経済新聞 電子版 - ビジネス・政治・金融・経済ニュース,NIKKEI INC.,News,6009,2010-10-13,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+14,364387007,The Wall Street Journal,"Dow Jones & Company, Inc., publisher of The Wall Street Journal.",News,6009,2010-04-01,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+15,313904711,PressReader: 뉴스 및 잡지,PressReader Inc,News,6009,2009-10-20,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+16,1081530898,The New Yorker,Advance Magazine Publishers Inc.,News,6009,2016-04-11,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+17,352509417,Washington Post: Breaking News,The Washington Post,News,6009,2010-03-03,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+18,1267195053,디지털농민신문,Farmer News,News,6009,2017-08-08,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+19,6504148117,NewsNinja: RSS & News Reader,Timelabs Ltd,News,6009,2024-06-17,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+20,398018310,CNBC: Stock Market & Business,Versant Media LLC,News,6009,2010-12-06,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+21,896628003,Espresso: World news in a shot,The Economist,News,6009,2014-11-05,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+22,1064216828,Reddit,"REDDIT, INC.",News,6009,2016-05-17,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+23,409882593,Barron’s - Investing Insights,"Dow Jones & Company, Inc., publisher of The Wall Street Journal.",News,6009,2010-12-22,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+24,888422857,Overcast Podcast App,"Overcast Radio, LLC",News,6009,2014-07-16,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+25,409128287,The Guardian - UK & World News,Guardian News and Media Limited,News,6009,2014-08-07,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+26,294047850,"Le Monde, Actualités en direct",Societe Editrice du Monde,News,6009,2008-11-14,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+27,6745809443,Byul - 실시간 경제 뉴스 & 가상화폐 뉴스,dongyeong kim,News,6009,2025-05-20,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+28,325920454,매일경제 - 매경플러스,매일경제신문,News,6009,2009-09-27,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+29,6740914910,Explorineer | 하루10분 글로벌IT트렌드읽기,SeungHyeon Lee,News,6009,2025-01-26,6600,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+30,845422455,Narwhal for Reddit,"robot swingset, llc.",News,6009,2014-04-10,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+31,397599894,The Atlantic Magazine,The Atlantic Monthly Group LLC,News,6009,2010-10-22,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+32,602660809,Reuters - Breaking World News,Thomson Reuters Enterprise Centre GmbH,News,6009,2013-03-19,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+33,671845403,New Scientist,New Scientist Ltd,News,6009,2013-09-18,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+34,1315818643,The Korea Times epaper,The Korea Times,News,6009,2018-01-28,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+35,6449040684,FT Digital Edition,Financial Times Ltd.,News,6009,2023-09-01,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+36,429622552,朝日新聞 - 国内外のニュースをいつでもどこでも,株式会社 朝日新聞社,News,6009,2011-07-14,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+37,1243410543,Podcast Player App - Castbox,Guru Network Limited,News,6009,2017-06-14,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+38,414834813,Pocket Casts: Podcast Player,Automattic,News,6009,2011-01-26,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+39,1115551289,Voicy - あの人の今が聴けるラジオ,"Voicy, Inc.",News,6009,2016-09-22,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+40,6760610225,World Monitor App,Hypecent,News,6009,2026-03-16,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+41,1363637349,Unread: An RSS Reader,Golden Hill Software,News,6009,2020-02-26,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+42,522343221,聴く日経,NIKKEI RADIO BROADCASTING CORPORATION,News,6009,2012-10-31,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+43,440157280,Tagesspiegel - Nachrichten,Verlag Der Tagesspiegel GmbH,News,6009,2011-07-01,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+44,1380254415,TEMPO,Tempo Inti Media,News,6009,2018-05-14,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+45,716442027,e-경향신문,BECUAI Corp,News,6009,2013-11-19,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+46,6475002485,Reeder.,Silvio Rizzi,News,6009,2024-09-05,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+47,1599036027,The Korea Economic Daily,The Korea Economic Daily,News,6009,2021-12-31,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+48,880104715,"Les Echos, actualités éco",Les Echos,News,6009,2014-06-19,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+49,402431189,Auto Kiosk,Motor Presse Stuttgart,News,6009,2010-11-28,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+50,640956497,ニュースはNewsPicks｜ビジネス・経済ニュース・就活,"UZABASE, Inc.",News,6009,2013-07-17,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+51,892355414,Inoreader: News & RSS reader,Innologica,News,6009,2014-07-05,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+52,6443839425,"비상장 제이스톡 -비상장주식,장외주식,공모주,미발행주식","Triplenine Holdings Co., Ltd.",News,6009,2022-10-18,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+53,1501592184,Matter: 독서 앱,"Dig Wells, Inc.",News,6009,2021-06-22,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+54,511127322,The Boston Globe ePaper,"BOSTON GLOBE MEDIA PARTNERS, LLC",News,6009,2012-03-20,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+55,319557427,Le Figaro Actualités en direct,Société du Figaro,News,6009,2009-08-01,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+56,6751728465,"Artemis - read, upvote, post",Zero Divide LTD,News,6009,2025-09-11,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+57,623201967,South China Morning Post: News,South China Morning Post Publishers Limited,News,6009,2013-06-02,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+58,436792321,The Times: UK & World News,Times Media Limited (Apps),News,6009,2025-08-06,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+59,6747209288,Era of Change,"Analytical Agency Era of Changes, LLC",News,6009,2025-09-25,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+60,1038892737,전문적인 연락처 백업 - 전화번호 백업,Giacomo Guglielmi,News,6009,2015-09-20,1100,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+61,6749870074,실검 위젯 – 홈화면 실시간검색어 위젯 뉴스,"cocoququ.co.,ltd",News,6009,2025-08-18,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+62,6752422352,NewsonTap,Blink travel innovations private limited,News,6009,2025-10-16,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+63,356023612,财新-原创高质量财经资讯报道,"Caixin Media Co., Ltd",News,6009,2010-03-02,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+64,1549450444,뉴닉 - 가장 쉬운 뉴스 브리핑,뉴닉,News,6009,2022-01-08,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+65,409126327,SME.sk,"Petit Press, a.s.",News,6009,2011-02-01,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+66,1485459932,The Information: Tech News,The Information,News,6009,2019-12-02,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+67,326634016,Corriere della Sera - Online,RCS MediaGroup S.p.A.,News,6009,2009-08-18,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+68,384101264,Daily Mail: Breaking News Live,dmg media ltd,News,6009,2011-12-21,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+69,556820250,The Times Literary Supplement,Times Media Limited (Apps),News,6009,2012-11-01,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+70,424881832,DER SPIEGEL - Nachrichten,DER SPIEGEL GmbH und Co. KG,News,6009,2011-03-31,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+71,6755754129,Embargo: 뉴스 스타일 AI 일기,Giyeop Hwang,News,6009,2026-01-13,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+72,6798112818,SBH News,DAESEONG KIM,News,6009,2026-09-21,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+73,524599864,Australian Financial Review,Fairfax Digital Australia & New Zealand Pty Limited,News,6009,2012-05-21,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+74,723302030,뉴스통 - News Portal,eTomato,News,6009,2013-10-20,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+75,554260576,Business Insider: News & more,"Insider, Inc.",News,6009,2012-09-04,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+76,1324203419,Ground News,Snapwise Inc.,News,6009,2018-04-22,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+77,372332300,産経新聞HD,産経新聞社,News,6009,2010-05-27,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+78,1515887675,Nikkei Asia - Business news,NIKKEI INC.,News,6009,2020-06-24,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+79,1003808504,Liveuamap,Altwork LLC,News,6009,2015-06-25,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+80,1474335294,GoodLinks: Read Later,Ngoc Luu,News,6009,2020-06-10,17000,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+81,373238146,LA Times,Los Angeles Times Communications LLC,News,6009,2010-06-21,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+82,396069556,Feedly - Smart News Reader,Feedly Inc.,News,6009,2010-11-19,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+83,458036083,BBC Science Focus Magazine,Our Media Limited,News,6009,2011-09-14,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+84,1014908979,F.A.Z. Der Tag - Nachrichten,Frankfurter Allgemeine Zeitung GmbH,News,6009,2015-07-15,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+85,1034995058,theSkimm,theSkimm,News,6009,2016-04-18,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+86,1149334962,5EPlay - Live for E-sports,"Hangzhou Leyu Zhan Network Technology Co., Ltd.",News,6009,2017-03-12,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+87,973361050,Podbean Podcast App & Player,Podbean Incorporated,News,6009,2015-04-01,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+88,6451085049,숏 뉴스,"KNSOO Co., Ltd.",News,6009,2023-07-12,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+89,1034756405,Foreign Policy News & Analysis,Foreign Policy Magazine,News,6009,2015-11-02,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+90,443870811,FT中文网 - 财经新闻与评论,Financial Times Ltd.,News,6009,2011-06-21,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+91,1056140583,LiveArt: The Art Market App,"Live Art AI, Inc.",News,6009,2015-11-10,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+92,504971191,TIME Magazine Asia,Time Magazine UK Limited,News,6009,2012-04-20,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+93,1124826100,thebell,"The Bell Co., Ltd",News,6009,2016-06-21,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+94,1199070742,Podcast App,"Evolve Global, Inc.",News,6009,2017-03-10,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+95,828889166,DIE ZEIT – Nachrichten,ZEIT ONLINE,News,6009,2014-05-20,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+96,979274575,Apollo for Reddit,Christian Selig,News,6009,2017-10-23,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+97,1499305186,뉴스스크랩,Juyeon Yu,News,6009,2020-02-22,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+98,1529445840,Reeder Classic,Silvio Rizzi,News,6009,2020-10-16,7700,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+99,288545208,Instapaper,"Instant Paper, Inc.",News,6009,2019-02-12,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json
+100,345569411,NZZ Nachrichten,Neue Zürcher Zeitung AG,News,6009,2009-12-17,0,2026-12-04T05:29:47-07:00,https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6009/json

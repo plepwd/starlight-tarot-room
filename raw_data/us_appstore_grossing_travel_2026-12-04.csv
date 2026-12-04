@@ -1,0 +1,101 @@
+rank,app_id,name,developer,category,category_id,release_date,price,feed_updated,source_url
+1,547436543,My Disney Experience,Disney,Travel,6003,2012-08-02,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+2,1358823008,Flighty – Live Flight Tracker,Flighty LLC,Travel,6003,2019-08-19,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+3,6740247064,Airclub - Flight Deals,Arcadia Labs Inc.,Travel,6003,2025-02-22,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+4,382233851,Flightradar24 | Flight Tracker,Flightradar24 AB,Travel,6003,2010-07-21,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+5,6755132266,ATC - Live Air Traffic Radio,Enhanced Radar,Travel,6003,2026-01-12,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+6,1022164656,Disneyland®,Disney,Travel,6003,2015-08-04,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+7,533365777,Flight Tracker +,Impala Studios,Travel,6003,2012-07-20,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+8,1097815000,Planes Live - Flight Tracker,Mosaic S.r.l.,Travel,6003,2016-06-16,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+9,1666079904,Track My Flight Now,East End Technologies Ltd.,Travel,6003,2023-05-31,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+10,1476732439,Wanderlog - Travel Planner,Vacation and Travel Planner App LLC,Travel,6003,2019-08-22,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+11,1275803975,RV LIFE - RV GPS & Campgrounds,"Social Knowledge, LLC",Travel,6003,2018-09-27,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+12,6443738607,Going: Find Flight Deals,"Scott's Cheap Flights, Inc. DBA Going",Travel,6003,2024-03-25,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+13,563910324,MarineTraffic - Ship Tracking,MarineTraffic Applications LTD,Travel,6003,2012-10-08,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+14,311035142,TripIt: Travel Planner,TripIt,Travel,6003,2009-04-10,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+15,1115912521,StaffTraveler,StaffTraveler Solutions B.V.,Travel,6003,2016-06-13,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+16,6446208302,Places: Curated Travel Guide,Raya App Inc,Travel,6003,2023-08-24,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+17,1187626329,The Dyrt RV GPS & Free Camping,The Dyrt,Travel,6003,2017-03-10,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+18,6759628645,FlightDeck - Flight Tracker,Attracts,Travel,6003,2026-03-01,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+19,6736921913,nomadtable: travel friends,Nomadtable Inc.,Travel,6003,2025-03-19,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+20,370820516,AllStays Camp & RV: Camping,Allstays LLC,Travel,6003,2010-05-13,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+21,6744909694,JetBack – Flight Price Savings,"JetBack Flight Tracking, LLC",Travel,6003,2025-04-30,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+22,918755226,FerryFriend,True Course LLC,Travel,6003,2014-09-22,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+23,1607823726,RatePunk: Cheap Plane Tickets,Yard Venture,Travel,6003,2022-02-18,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+24,1486556203,iOverlander,"iOverlander, LLC",Travel,6003,2024-06-03,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+25,6753592996,FlightSky: Live Plane Radar,Ocean Float Mobile,Travel,6003,2025-10-15,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+26,316793974,FlightAware Flight Tracker,FlightAware,Travel,6003,2009-06-04,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+27,6446201532,Currency Converter Calculator•,INVENTO ONE PRIVATE LIMITED,Travel,6003,2023-03-26,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+28,510623322,"MAPS.ME: Offline Maps, GPS Nav",Convexity Holdings AG,Travel,6003,2012-04-12,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+29,1596595516,Parkwolf: National Park Guide,Parkwolf LLC,Travel,6003,2022-04-04,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+30,6752702608,Nebuluxe,"HONG KONG YINLI BOYING NETWORK TECHNOLOGY CO., LIMITED",Travel,6003,2025-09-22,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+31,1556610358,Aoocat,"Henan Jiuchong Commerce and Trade Co., Ltd.",Travel,6003,2021-03-18,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+32,1380684374,Timeshifter,Timeshifter Inc.,Travel,6003,2018-06-19,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+33,1586225563,Stakeout,Wildcard Software LLC,Travel,6003,2021-09-22,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+34,361273585,Plane Finder ⁃ Flight Tracker,pinkfroot limited,Travel,6003,2010-03-15,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+35,1429967544,Tripsy: Travel Planner,Tripsy LLC,Travel,6003,2018-10-25,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+36,6608970045,Flight Tracker: Plane Radar 24,Sofiia Mertsalova,Travel,6003,2024-08-16,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+37,6809385362,Mapsy: Live Earth Map & Cams,KRONIK APP YAZILIM,Travel,6003,2026-09-14,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+38,6743083064,NOBL AIR,Nysonian Inc,Travel,6003,2025-11-17,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+39,525642917,"Couchsurfing: Stay, Meet, Host",CouchSurfing International Inc.,Travel,6003,2012-06-06,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+40,6471097370,Flight Tracker Airplane Radar,Oleksandr Selivanov,Travel,6003,2023-11-29,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+41,6450123749,tripbff - travel friends,TRIPBFF LLC,Travel,6003,2023-06-16,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+42,6792154160,Rift - Secret Flights,"RIFT TRAVEL, INC.",Travel,6003,2026-07-24,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+43,680148327,been,VINCI APPS,Travel,6003,2013-07-30,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+44,6450018140,FlyMeOut,Flymeout Inc.,Travel,6003,2023-06-14,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+45,6759443026,Plotline: Travel Map & Planner,"Plotline Travel, Inc.",Travel,6003,2026-03-17,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+46,650684932,OBD Fusion,"OCTech, LLC",Travel,6003,2013-06-01,9.99,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+47,1637288336,MagicTable: Mouse Watcher,Velocity Raptor Incorporated,Travel,6003,2022-12-11,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+48,6466661045,Roame - Award Travel,"ROAME HOLDINGS, INC",Travel,6003,2023-10-26,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+49,1241264761,iTranslate Converse,Mosaic S.r.l.,Travel,6003,2017-08-03,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+50,6499468500,SearchGWP Go Wild Pass Flights,Anthony Sarlo,Travel,6003,2024-04-29,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+51,1493710948,Staff Airlines: Non-Rev Travel,Agat Systems SL,Travel,6003,2020-04-04,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+52,1321631420,Harvest Hosts - RV Camping,Harvest Hosts,Travel,6003,2017-12-12,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+53,6798393574,Roam: Travel Packing Lists,Trevor Ringle,Travel,6003,2026-08-15,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+54,6748781672,Rhyme - Itinerary Planner,LOGOS STUDIO INC.,Travel,6003,2025-10-28,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+55,6815056131,Travel Memento,"MIESCO, INC.",Travel,6003,2026-11-04,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+56,1281916692,GroomerTracker,Up North Fun LLC,Travel,6003,2017-11-15,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+57,623691968,Unit Converter - Best Unit App,Alan Mrvica,Travel,6003,2013-03-26,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+58,417207307,GPSmyCity: Walks in 1K+ Cities,"GPSmyCity.com, Inc.",Travel,6003,2011-03-28,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+59,6446057715,Cruce Directo Garitas,Jordan Usiel Lopez Verdugo,Travel,6003,2023-08-23,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+60,944060491,Roadtrippers - Trip Planner,Roadtrippers,Travel,6003,2014-11-25,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+61,852027939,VoiceMap: Audio Tours & Guides,Audio Guide,Travel,6003,2014-06-06,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+62,6670343794,Awaybook: Hotel Stay Tracker,Away Studio LLC,Travel,6003,2024-10-06,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+63,1460032075,GuideAlong | GPS Audio Tours,GyPSy Guide LLC,Travel,6003,2021-04-06,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+64,1335839375,Pin Traveler: Track Travel Map,Pin Traveler LLC,Travel,6003,2018-08-04,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+65,317703490,Flight Update Pro,"Silverware Software, LLC",Travel,6003,2009-05-30,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+66,1382240614,Sky Guru: Fear of Flying Help,SkyGuru,Travel,6003,2018-06-21,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+67,947925763,Polarsteps,Polarsteps B.V.,Travel,6003,2015-03-23,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+68,6744014373,Mileage IQ,AAB Creative Studio,Travel,6003,2025-04-10,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+69,6809173786,FlyBud – Flight & Turbulence,Jaume Ros,Travel,6003,2026-09-30,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+70,317809458,LiveATC Air Radio,Dave Pascoe,Travel,6003,2009-06-09,5.99,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+71,284220417,Currency,Jeffrey Grossman,Travel,6003,2019-02-01,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+72,6648756794,PointsYeah,PointsYeah Inc,Travel,6003,2025-08-12,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+73,6624300664,Wetolove,"Henan Hounan Electronic Science & Technology Co., Ltd",Travel,6003,2024-09-25,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+74,1382868950,AirNav Radar | Flight Tracker,AirNav Systems,Travel,6003,2018-07-27,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+75,6758586511,TripDeals - Cheap Flight Deals,MREI EDUCATION LTD,Travel,6003,2026-03-03,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+76,6772989457,RV Camping Planner: Camp Route,Scate,Travel,6003,2026-06-23,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+77,6450622635,Ultra Fast EV Charging Station,WarthogLab,Travel,6003,2023-06-26,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+78,917288465,Mapstr – Save & Follow Places,Hulab,Travel,6003,2014-10-19,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+79,348890820,Hostelworld: Hostel Travel App,Web Reservations International,Travel,6003,2010-01-18,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+80,6748402670,Travel Packing List: Bagio,Marco Pollmann,Travel,6003,2025-07-28,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+81,6449265212,seats.aero,seats.aero,Travel,6003,2023-05-30,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+82,6754333812,AwardTool,AwardX LLC,Travel,6003,2025-12-17,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+83,1528601773,Ride Beep App,William Nussman,Travel,6003,2020-10-22,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+84,6760207116,AeroLOPA: Aircraft Seat Maps,AeroLOPA Ltd,Travel,6003,2026-08-26,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+85,934850257,OsmAnd Maps Travel & Navigate,OsmAND B.V.,Travel,6003,2015-04-21,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+86,6444348575,Revealed Travel Guides,"WizardPublications, Inc.",Travel,6003,2023-02-15,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+87,388442727,AwardWallet: Track Rewards,"AwardWallet, LLC",Travel,6003,2010-08-26,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+88,6752501722,iReside: Tax Residency Tracker,Quinn Moran,Travel,6003,2026-01-04,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+89,399057337,Flightview - Flight Tracker,FlightView Inc.,Travel,6003,2010-10-29,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+90,6779616188,Earthive: GPS Map & Navigation,Funsol Technologies FZE LLC,Travel,6003,2026-10-09,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+91,1001885430,Showaround - Find a Local,IT Benefits,Travel,6003,2015-10-26,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+92,1042610682,Flying Calmly,Carlos Aviles Software,Travel,6003,2016-06-15,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+93,6814020878,Park Scout: Disneyland Guide,Timothy Sarquis,Travel,6003,2026-10-20,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+94,6745259618,Free Calling & eSIM for Travel,AMPLIFY VENTURES,Travel,6003,2025-07-16,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+95,6751967392,TerraCam: GPS Satellite,Oanh Hoang,Travel,6003,2025-09-16,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+96,6765922336,Flying - Flight Tracker,"Stratos Explorations, LLC",Travel,6003,2026-10-03,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+97,695969271,RV Parky - Parks & Campgrounds,"RA Outdoors, LLC, d/b/a Aspira",Travel,6003,2013-09-12,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+98,1628299171,Green Book Global: Trip Safety,Green Book Global,Travel,6003,2022-06-21,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+99,6805897875,Flightsy: AI Flight Tracker,Flame Teknoloji Yatırımları Limited Şirketi,Travel,6003,2026-10-15,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
+100,6761544101,CruiseSignal - Price Tracker,Akinyemi & Co Ltd.,Travel,6003,2026-05-26,0.00,2026-12-04T05:30:03-07:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6003/json
